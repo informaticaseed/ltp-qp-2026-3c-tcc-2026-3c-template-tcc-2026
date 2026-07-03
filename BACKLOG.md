@@ -1,14 +1,6 @@
-# Backlog do MVP — [Nome do Grupo]
-
-> Este arquivo é o resumo fixo do projeto.
-> O backlog semanal vivo fica nas **Issues** do repositório.
-> Acesse: github.com/informaticaseed/[repo]/issues
-
----
-
 ## 🎯 Objetivo do MVP
 
-(Descreva em 2-3 frases o que o MVP precisa entregar)
+Desenvolver uma plataforma inicial de classificação de IAs, onde o usuário possa criar uma conta, fazer login e acessar uma interface simples para visualizar e experimentar diferentes inteligências artificiais. O sistema deve salvar os dados em um banco de dados e permitir testes básicos das funcionalidades principais.
 
 ---
 
@@ -16,12 +8,12 @@
 
 | # | Funcionalidade | Prioridade | Status |
 |---|---------------|-----------|--------|
-| 1 | (escreva aqui) | Alta | ⏳ A fazer |
-| 2 | (escreva aqui) | Alta | ⏳ A fazer |
-| 3 | (escreva aqui) | Alta | ⏳ A fazer |
-| 4 | (escreva aqui) | Média | ⏳ A fazer |
-| 5 | (escreva aqui) | Média | ⏳ A fazer |
-| 6 | (escreva aqui) | Baixa | ⏳ A fazer |
+| 1 | Login do usuário | Alta | ⏳ A fazer |
+| 2 | Cadastro | Alta | ⏳ A fazer |
+| 3 | Banco de dados | Alta | ⏳ A fazer |
+| 4 | Design do aplicativo | Média | ⏳ A fazer |
+| 5 | Experimentação das IA's | Média | ⏳ A fazer |
+| 6 | Acesso as IA's  | Baixa | ⏳ A fazer |
 
 > Atualize o Status conforme avança: ⏳ A fazer → 🔄 Fazendo → ✅ Feito
 
@@ -29,8 +21,8 @@
 
 ## 🚫 Fora do escopo (não entra no MVP)
 
-- (o que vocês decidiram não fazer)
-- (o que ficou para depois)
+- Um outro tema abordando a execução de jogos simples.
+- Criação de uma plataforma completa de produção do TCC
 
 ---
 
@@ -38,5 +30,6 @@
 
 - **Issues (backlog semanal):** [link das issues]
 - **Pull Requests:** [link dos PRs]
-- **Painel do professor:** [link do GitHub Project]
-- **Diagrama de arquitetura:** docs/arquitetura.md
+
+recuperacao: melhora o fora do escopo
+recuperacao: atualiza objetivo do MVP
