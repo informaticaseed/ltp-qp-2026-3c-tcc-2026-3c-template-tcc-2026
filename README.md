@@ -1,15 +1,15 @@
-# TCC 2026 — PANC'S
+# TCC 2026 — PANC'S 
 **LTP3 + QP3 · CEMIC 2026 · Prof. Rafael Martins Alves**
 
 ---
+
+
 
 ## 👥 Integrantes
 
 | Nome completo | GitHub | Turma |
 |--------------|--------|-------|
-| (Carolinne Alves da Mota) | carolinnealvesdamota-cell | 3C |
-| (Luiz Eduardo de Toledo Aleixo) | luiztoledoaleixo-cell | 3C |
-| (Ana Carolina Carvalho Rodrigues) | anacarolinacarvalhorodrigues-cell | 3C |
+| (Ana Carolina Carvalho Rodrigues) | anacarolrodrigues08-hue | 3C |
 
 **Tema:** (Desenvolvimento de um site informativo sobre Plantas Alimentícias Não Convencionais (PANC’s).)
 **Tecnologia:** Python + Flask + SQLite
@@ -35,31 +35,51 @@ O site busca promover educação alimentar e conscientização sobre alternativa
 ## 📁 Estrutura do projeto
 
 ```
-├── README.md           ← este arquivo
-├── BACKLOG.md          ← resumo fixo do MVP e links
-├── docs/
-│   ├── arquitetura.md  ← diagrama de arquitetura
-│   └── decisoes/       ← registros de decisão técnica (ADR)
-├── diagramas/          ← imagens e diagramas
-├── evidencias/         ← screenshots das demos
-├── src/                ← código do sistema
-└── tests/              ← testes automáticos
+pancs_site/
+│
+├── app.py              # Arquivo principal do servidor Flask e rotas
+├── pancs_data.py       # Arquivo com os dados das PANCs (aquele dicionário)
+├── requirements.txt    # Dependências do projeto (Flask, pytest, etc.)
+├── vercel.json         # Configuração de deploy para a Vercel
+│
+├── static/             # Pasta para arquivos que o navegador baixa direto
+│   ├── css/            # Arquivos de estilização (.css)
+│   └── imagens/        # Fotos e ilustrações das plantas
+│
+└── templates/          # Páginas HTML que o Flask renderiza
+    ├── index.html      # Página inicial (Lista de plantas)
+    └── detalhe.html    # Página com os detalhes de cada planta
 ```
 
 ---
 
 ## ⚡ Comandos rápidos
 
+**Requisito:** Python 3.9 ou superior.
+
 ```bash
 # Clonar o repositório
 git clone <URL>
+cd tcc-2026-3c-panc-s
+
+# Criar e ativar o ambiente virtual (venv)
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+source .venv/Scripts/activate
+source .venv/bin/activate
+
+# Instalar as dependências
+pip install -r requirements.txt
 
 # Rodar o projeto
-pip install -r requirements.txt
 python src/app.py
+# Site disponível em http://127.0.0.1:5000
 
 # Rodar os testes
 pytest tests/ -v
-``` 
- 
- 
+```
+
+
+
+
+
