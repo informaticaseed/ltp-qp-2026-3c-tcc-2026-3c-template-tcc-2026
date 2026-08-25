@@ -7,19 +7,21 @@
 
 | Nome completo | GitHub | Turma |
 |--------------|--------|-------|
-| (Carolinne Alves da Mota) | carolinnealvesdamota-cell | 3C |
-| (Luiz Eduardo de Toledo Aleixo) | luiztoledoaleixo-cell | 3C |
-| (Ana Carolina Carvalho Rodrigues) | anacarolinacarvalhorodrigues-cell | 3C |
 
-**Tema:** (Desenvolvimento de um site informativo sobre Plantas Alimentícias Não Convencionais (PANC’s).)
-**Tecnologia:** Python + Flask + SQLite
+| Vitor Lisboa Vilarindo | @vitorvilarindo | 3C |
+
+**Tema:** OS PROBLEMAS DA PREDOMINANCIA DA CONTABILIDADE ANALOGICA EM INSTITUIÇÕES DO TERCEIRO SETOR:
+**Tecnologia:** JavaScript + NodeJS + Fastfy + PostgreeSql + React
+=======
+
 
 ---
 
 ## 🎯 O que o sistema faz
 
-(O sistema consiste em um site informativo desenvolvido para divulgar conhecimento sobre as Plantas Alimentícias Não Convencionais (PANC’s). O objetivo é facilitar o acesso da população a informações confiáveis sobre identificação, benefícios e formas de utilização dessas plantas na alimentação do dia a dia.
-O site busca promover educação alimentar e conscientização sobre alternativas sustentáveis e nutritivas presentes na biodiversidade brasileira.)
+
+Ele padroniza e agiliza a criação de relatórios de prestação de contas à receita federal. Gerencia níveis de acesso. E gera um dashboard em tempo real com os recursos disponiveis e os gastos.
+=======
 
 ---
 
