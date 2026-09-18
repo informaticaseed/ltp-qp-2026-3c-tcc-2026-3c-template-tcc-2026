@@ -1,15 +1,15 @@
-# TCC 2026 — PANC'S
+# TCC 2026 — PANC'S 
 **LTP3 + QP3 · CEMIC 2026 · Prof. Rafael Martins Alves**
 
 ---
+
+
 
 ## 👥 Integrantes
 
 | Nome completo | GitHub | Turma |
 |--------------|--------|-------|
-| (Carolinne Alves da Mota) | carolinnealvesdamota-cell | 3C |
-| (Luiz Eduardo de Toledo Aleixo) | luiztoledoaleixo-cell | 3C |
-| (Ana Carolina Carvalho Rodrigues) | anacarolinacarvalhorodrigues-cell | 3C |
+| (Ana Carolina Carvalho Rodrigues) | anacarolrodrigues08-hue | 3C |
 
 **Tema:** (Desenvolvimento de um site informativo sobre Plantas Alimentícias Não Convencionais (PANC’s).)
 **Tecnologia:** Python + Flask + SQLite
@@ -35,31 +35,76 @@ O site busca promover educação alimentar e conscientização sobre alternativa
 ## 📁 Estrutura do projeto
 
 ```
-├── README.md           ← este arquivo
-├── BACKLOG.md          ← resumo fixo do MVP e links
-├── docs/
-│   ├── arquitetura.md  ← diagrama de arquitetura
-│   └── decisoes/       ← registros de decisão técnica (ADR)
-├── diagramas/          ← imagens e diagramas
-├── evidencias/         ← screenshots das demos
-├── src/                ← código do sistema
-└── tests/              ← testes automáticos
+tcc-2026-3c-panc-s/
+│
+├── requirements.txt        # Dependências do projeto (Flask, pytest, etc.)
+├── .env.example             # Modelo do arquivo .env
+│
+└── src/
+    ├── app.py               # Arquivo principal do servidor Flask e rotas
+    ├── models.py            # Tabelas do banco: Usuario, Topico, Comentario
+    ├── pancs_data.py        # Dados das PANCs (dicionário fixo)
+    │
+    ├── static/
+    │   └── css/style.css    # Estilização (.css)
+    │   └── imagens/         # Onde ficam as imagens usadas no site
+    │
+    └── templates/           # Páginas HTML que o Flask renderiza
+        ├── base.html            # Layout comum (menu, rodapé)
+        ├── index.html           # Página inicial (lista de plantas)
+        ├── detalhe.html         # Detalhes de cada planta
+        ├── login.html
+        ├── cadastro.html
+        └── forum/
+            ├── lista.html       # Lista de tópicos do fórum
+            ├── novo_topico.html
+            └── topico.html      # Tópico + comentários
 ```
+
+---
+
+## 🌱 Funcionalidades
+
+- **Catálogo de PANCs**
+   Lista e página de detalhe de cada planta (não exige login)
+- **Cadastro e login de usuários** 
+   Senha guardada com hash, nunca em texto puro
+- **Fórum** 
+   Qualquer pessoa pode ler os tópicos; criar tópico e comentar exige login
 
 ---
 
 ## ⚡ Comandos rápidos
 
+**Requisito:** Python 3.9 ou superior.
+
 ```bash
 # Clonar o repositório
 git clone <URL>
+cd tcc-2026-3c-panc-s
+
+# Criar e ativar o ambiente virtual (venv)
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+source .venv/Scripts/activate
+source .venv/bin/activate
+
+# Instalar as dependências
+pip install -r requirements.txt
+cp .env.example .env
 
 # Rodar o projeto
-pip install -r requirements.txt
 python src/app.py
+# Site disponível em http://127.0.0.1:5000
 
 # Rodar os testes
 pytest tests/ -v
-``` 
- 
- 
+```
+
+O banco de dados (`panc.db`, SQLite) é criado automaticamente na primeira vez que o site roda.
+
+---
+
+## Ver online
+
+O site (https://anacarol.pythonanywhere.com) fica hospedado gratuitamente no **PythonAnywhere**, que usa o mesmo SQLite do desenvolvimento.
